@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ecuaciones del plano - Modo parcial</title>
+  <style>
+    :root {
+      --bg: #f7f4ec;
+      --panel: #fffdf8;
+      --ink: #1f1d18;
+      --muted: #6a6254;
+      --line: #d7cfbe;
+      --accent: #0b5d4b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #efe5d1 0, transparent 28rem),
+        linear-gradient(180deg, #faf7ef 0%, var(--bg) 100%);
+      line-height: 1.45;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      box-shadow: 0 12px 30px rgba(40, 32, 18, 0.06);
+    }
+    h1, h2 { margin: 0 0 12px; line-height: 1.15; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.1rem; color: var(--accent); }
+    p, ul { margin: 0 0 10px; }
+    ul { padding-left: 20px; }
+    .meta { color: var(--muted); font-size: 0.95rem; }
+    .tree, .flow, .answer, .machete {
+      font-family: "Courier New", monospace;
+      white-space: pre-wrap;
+      background: #f4efe4;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    code {
+      background: #f1ebdc;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Ecuaciones del plano - modo parcial</h1>
+      <p class="meta">Export HTML de estudio con formulas y referencias del vault.</p>
+    </section>
+
+    <section class="card">
+      <h2>Fuentes usadas</h2>
+      <ul>
+        <li><code>AGA_Algebra_Vault/02_Ruta_De_Estudio.md</code></li>
+        <li><code>AGA_Algebra_Vault/05_Indice_Machetes.md</code></li>
+        <li><code>AGA_Algebra_Vault/10_Unidad_1_Vectores_Recta_Plano/Ecuaciones_del_plano_machete.md</code></li>
+        <li><code>AGA_Algebra_Vault/10_Unidad_1_Vectores_Recta_Plano/04_Ecuaciones_del_plano.md</code></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Idea minima</h2>
+      <p>Un plano queda determinado por un punto \(P_0=(x_0,y_0,z_0)\) y un vector normal \(\vec n=(a,b,c)\).</p>
+      <p>\[
+      a(x-x_0)+b(y-y_0)+c(z-z_0)=0
+      \]</p>
+      <p>Forma general:</p>
+      <p>\[
+      ax+by+cz+d=0
+      \]</p>
+    </section>
+
+    <section class="card">
+      <h2>Arbol de decision</h2>
+      <div class="tree">¿Te dan normal y punto?
+├─ Si → usar ecuacion punto-normal
+└─ No → construir la normal
+
+¿Te dan tres puntos?
+├─ Si → formar dos vectores del plano y hacer producto vectorial
+└─ No → mirar si te dan dos direcciones del plano
+
+¿Piden pasar a forma general?
+├─ Si → desarrollar la ecuacion
+└─ No → dejarla en forma punto-normal o vectorial</div>
+    </section>
+
+    <section class="card">
+      <h2>Paso a paso visual</h2>
+      <div class="flow">Dato:
+Punto \(P_0=(x_0,y_0,z_0)\)
+Normal \(\vec n=(a,b,c)\)
+↓
+Armo:
+\[
+a(x-x_0)+b(y-y_0)+c(z-z_0)=0
+\]
+↓
+Desarrollo:
+\[
+ax+by+cz+d=0
+\]
+↓
+Si falta \(d\), reemplazo un punto del plano</div>
+    </section>
+
+    <section class="card">
+      <h2>Trampas tipicas</h2>
+      <ul>
+        <li>Usar un vector del plano como si fuera normal.</li>
+        <li>Si te dan tres puntos, primero hay que construir dos vectores del plano.</li>
+        <li>Para hallar \(d\), reemplaza un punto del plano, no uno cualquiera.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Mini machete</h2>
+      <div class="machete">Plano = punto + normal
+
+\[
+\boxed{a(x-x_0)+b(y-y_0)+c(z-z_0)=0}
+\]
+
+Si no hay normal:
+\[
+\vec n=\vec u\times \vec v
+\]</div>
+    </section>
+  </main>
+</body>
+</html>

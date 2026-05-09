@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rectas en R3 - Modo parcial</title>
+  <style>
+    :root {
+      --bg: #f7f4ec;
+      --panel: #fffdf8;
+      --ink: #1f1d18;
+      --muted: #6a6254;
+      --line: #d7cfbe;
+      --accent: #0b5d4b;
+      --accent-2: #7f3b08;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #efe5d1 0, transparent 28rem),
+        linear-gradient(180deg, #faf7ef 0%, var(--bg) 100%);
+      line-height: 1.45;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      box-shadow: 0 12px 30px rgba(40, 32, 18, 0.06);
+    }
+    h1, h2 { margin: 0 0 12px; line-height: 1.15; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.1rem; color: var(--accent); }
+    p, ul, ol { margin: 0 0 10px; }
+    ul, ol { padding-left: 20px; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .tree, .flow, .answer, .machete {
+      font-family: "Courier New", monospace;
+      white-space: pre-wrap;
+      background: #f4efe4;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .refs code {
+      background: #f1ebdc;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+    .accent {
+      color: var(--accent-2);
+      font-weight: bold;
+    }
+  </style>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']], displayMath: [['\\[', '\\]']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Rectas en R3 - modo parcial</h1>
+      <p class="meta">Export HTML de estudio con formulas y referencias del vault.</p>
+    </section>
+
+    <section class="card refs">
+      <h2>Fuentes usadas</h2>
+      <ul>
+        <li><code>AGA_Algebra_Vault/02_Ruta_De_Estudio.md</code></li>
+        <li><code>AGA_Algebra_Vault/05_Indice_Machetes.md</code></li>
+        <li><code>AGA_Algebra_Vault/10_Unidad_1_Vectores_Recta_Plano/Ecuaciones_de_recta_en_R3_machete.md</code></li>
+        <li><code>AGA_Algebra_Vault/10_Unidad_1_Vectores_Recta_Plano/07_Recta_en_R3.md</code></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>TRIAGE</h2>
+      <ul>
+        <li><span class="accent">Tema:</span> Rectas en \(\mathbb{R}^3\)</li>
+        <li><span class="accent">Por que importa:</span> base para interseccion recta-plano, plano que contiene dos rectas, paralelismo y distancia.</li>
+        <li><span class="accent">Que entra:</span> construir recta, pasar a parametricas, usar vector director.</li>
+        <li><span class="accent">Que no es prioridad:</span> proyecciones largas o formulas aisladas.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>CLASIFICACION</h2>
+      <p><strong>Tipo:</strong> Geometria analitica</p>
+      <p><strong>Tema:</strong> Recta en \(\mathbb{R}^3\)</p>
+      <p><strong>Que me pide:</strong> reconocer o construir una recta usando punto + direccion.</p>
+    </section>
+
+    <section class="card">
+      <h2>IDEA MINIMA</h2>
+      <p>Una recta en \(\mathbb{R}^3\) necesita un punto \(P_0\) y un vector director \(\vec v\).</p>
+      <p>\[
+        r:(x,y,z)=P_0+\lambda \vec v
+      \]</p>
+      <p>Si \(P_0=(x_0,y_0,z_0)\) y \(\vec v=(a,b,c)\):</p>
+      <p>\[
+        (x,y,z)=(x_0,y_0,z_0)+\lambda(a,b,c)
+      \]</p>
+    </section>
+
+    <section class="card">
+      <h2>ARBOL DE DECISION</h2>
+      <div class="tree">¿Me dan punto y vector director?
+├─ Si → escribo directo \(r=P_0+\lambda\vec v\)
+└─ No → busco como obtenerlos
+
+¿Me dan dos puntos?
+├─ Si → \(\vec v=\overrightarrow{AB}=B-A\)
+└─ No → miro si viene como interseccion de planos
+
+¿Me dan dos planos?
+├─ Si → la recta es la interseccion
+└─ Necesito hallar un punto y un vector director</div>
+    </section>
+
+    <section class="card">
+      <h2>PASO A PASO VISUAL</h2>
+      <div class="flow">Caso tipico: recta por dos puntos
+
+\[
+A(x_1,y_1,z_1),\quad B(x_2,y_2,z_2)
+\]
+↓
+Calculo direccion:
+\[
+\vec v=B-A=(x_2-x_1,\ y_2-y_1,\ z_2-z_1)
+\]
+↓
+Uso uno de los puntos:
+\[
+r:(x,y,z)=A+\lambda\vec v
+\]
+↓
+Parametricas:
+\[
+x=x_1+\lambda v_x,\quad
+y=y_1+\lambda v_y,\quad
+z=z_1+\lambda v_z
+\]</div>
+    </section>
+
+    <section class="card">
+      <h2>TRAMPAS TIPICAS</h2>
+      <ul>
+        <li>Usar dos puntos como si fueran dos vectores.</li>
+        <li>Olvidar que el vector director es una resta.</li>
+        <li>Cambiar el orden \(B-A\) no cambia la recta, solo el sentido.</li>
+        <li>Si una componente del director es \(0\), esa coordenada queda constante.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>RESPUESTA FINAL</h2>
+      <div class="answer">Para construir una recta en \(\mathbb{R}^3\), busca siempre:
+
+\[
+\boxed{r:(x,y,z)=P_0+\lambda\vec v}
+\]
+
+Si te dan dos puntos:
+
+\[
+\boxed{\vec v=B-A}
+\]</div>
+    </section>
+
+    <section class="card">
+      <h2>MINI MACHETE</h2>
+      <div class="machete">Recta en \(\mathbb{R}^3\):
+\[
+\boxed{\text{punto + direccion}}
+\]
+
+Dos puntos:
+\[
+\boxed{\vec v=B-A}
+\]
+
+Componente \(0\) en el director:
+\[
+\boxed{\text{coordenada constante}}
+\]</div>
+    </section>
+  </main>
+</body>
+</html>
