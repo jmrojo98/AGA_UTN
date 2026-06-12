@@ -1,0 +1,4 @@
+interface:
+  display_name: "Algebra Visual Tutor"
+  short_description: "Tutor visual y adaptativo de Algebra universitaria"
+  default_prompt: "Use $algebra-visual-tutor para aprender un tema de Algebra paso a paso en modo de concentracion media."

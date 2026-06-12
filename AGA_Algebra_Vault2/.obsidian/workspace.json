@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "940f41951956e68c",
+    "type": "split",
+    "children": [
+      {
+        "id": "a2335f6f01768247",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6bc555bd1aefb901",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "da4e5a329f5b047e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea8cec35bf12b270",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ca4635c10a6be100",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "57581b41fed2738b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cb2fcb0a5ab64548",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "8f0f7b1e8ed4470a",
+    "type": "split",
+    "children": [
+      {
+        "id": "02890427c13601de",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0788706b95968322",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "log.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for log"
+            }
+          },
+          {
+            "id": "d6278f42830aff32",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "log.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from log"
+            }
+          },
+          {
+            "id": "12dccdd88e4dd708",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ab3d11a6c45a8f9f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "79a509e79195f1d8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "log.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of log"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6bc555bd1aefb901",
+  "lastOpenFiles": [
+    "10_Transformaciones_Lineales/machetes/01_como_decidir_si_es_transformacion_lineal.md",
+    "10_Transformaciones_Lineales/machetes/03_construir_formula_desde_base.md",
+    "10_Transformaciones_Lineales/03_Teorema_fundamental_de_transformaciones_lineales.md",
+    "10_Transformaciones_Lineales/machetes/02_nucleo_imagen_clasificacion.md",
+    "10_Transformaciones_Lineales/02_Nucleo_imagen_y_clasificacion.md",
+    "log.md",
+    "index.md",
+    "10_Transformaciones_Lineales/01_Definicion_y_propiedades_de_transformaciones_lineales.md",
+    "10_Transformaciones_Lineales/00_Unidad_Transformaciones_Lineales.md",
+    "Welcome.md",
+    "90_Fuentes_Originales/Fuentes.md",
+    "90_Fuentes_Originales",
+    "10_Transformaciones_Lineales/machetes",
+    "10_Transformaciones_Lineales",
+    "05_Indice_Machetes.md",
+    "04_Ejercicios_Tipo_Parcial.md",
+    "03_Errores_Tipicos.md",
+    "02_Ruta_De_Estudio.md",
+    "01_Que_Entra_Y_Que_No.md",
+    "00_Mapa_General.md",
+    "AGENTS.md",
+    "_plantillas",
+    "80_Consultas",
+    "70_Practica",
+    "40_Unidad_4_Sistemas",
+    "30_Unidad_3_Espacios_Vectoriales",
+    "20_Unidad_2_Matrices_Determinantes",
+    "10_Unidad_1_Vectores_Recta_Plano",
+    "llm_wiki.md"
+  ]
+}

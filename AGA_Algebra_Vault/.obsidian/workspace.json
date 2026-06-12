@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c371d8eb00b07770",
+        "id": "6c436197ed0a8ff7",
         "type": "tabs",
         "children": [
           {
-            "id": "d992c5a812828344",
+            "id": "c4def3b1fa4d4029",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -40,7 +40,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de archivos"
+              "title": "Files"
             }
           },
           {
@@ -167,15 +167,28 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir selector rápido": false,
-      "graph:Abrir vista gráfica": false,
-      "canvas:Crear nuevo lienzo": false,
-      "daily-notes:Abrir la nota de hoy": false,
-      "templates:Insertar plantilla": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
-  "active": "d992c5a812828344",
-  "lastOpenFiles": []
+  "active": "c4def3b1fa4d4029",
+  "lastOpenFiles": [
+    "10_Unidad_1_Vectores_Recta_Plano/Simetria_respecto_de_un_plano_machete.md",
+    "30_Unidad_3_Espacios_Vectoriales/02_Conjunto_generador_LI_LD_base_y_dimension.md",
+    "30_Unidad_3_Espacios_Vectoriales/01_Espacios_y_subespacios_vectoriales.md",
+    "40_Unidad_4_Sistemas/01_Rango_y_sistemas_de_ecuaciones_lineales.md",
+    "01_Que_Entra_Y_Que_No.md",
+    "00_Mapa_General.md",
+    "10_Unidad_1_Vectores_Recta_Plano/02_Producto_escalar_en_R3.md",
+    "10_Unidad_1_Vectores_Recta_Plano/01_Introduccion_a_vectores_en_R3.md",
+    "40_Unidad_4_Sistemas/Rango_machete.md",
+    "10_Unidad_1_Vectores_Recta_Plano/09_Distancias_y_proyecciones.md",
+    "10_Unidad_1_Vectores_Recta_Plano/04_Ecuaciones_del_plano.md",
+    "02_Ruta_De_Estudio.md"
+  ]
 }
